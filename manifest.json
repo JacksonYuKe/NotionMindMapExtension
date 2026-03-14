@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Notion Auto Replace My Content",
+  "version": "1.0.0",
+  "description": "Automatically clicks all 'Replace my content' buttons when a Notion page loads.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.notion.so/*",
+        "https://notion.so/*",
+        "https://www.notion.com/*",
+        "https://notion.com/*",
+        "https://aif.notion.so/*",
+        "https://mindmap.so/*",
+        "https://*.mindmap.so/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
